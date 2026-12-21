@@ -1,0 +1,208 @@
+English|Русский
+English (en)|Русский
+English (United States)|Русский
+English (United Kingdom)|Русский
+Credits|Авторы
+Loading...|Загрузка…
+Loading|Загрузка
+Last Save|Последнее сохранение
+Title|Название
+Edgar Allan Poe, "Annabel Lee" 1849|Эдгар Аллан По, «Аннабель Ли», 1849
+Skip|<size=75%>Пропуск</size>
+Mom Only|Только мама
+Autosave|Автосохранение
+Dialogue Volume|Громкость речи
+Quit|Выход
+Pets|Питомцы
+Windowed|В окне
+Fullscreen Borderless|Без рамки
+Fullscreen|Во весь экран
+Mute Voice Blips|Без звуков речи
+Duplicity|Двуличие
+Open In Explorer|Открыть в проводнике
+Assimilation|Ассимиляция
+A game by HO! Games|Игра студии HO! Games
+Delete Shared Data|Сбросить прогресс
+<size=66%>Seen story, tutorials, collections, etc.|<size=66%>Прочитанное, обучение, коллекции и т. д.
+Delete|Удалить
+See All Autosaves >>|Все автосохранения >>
+Sequences|Сцены
+Option A|Вариант А
+Gameplay|Игра
+Playtest Survey|Опрос об игре
+Playtesters|Тестировщики
+Written and Produced by Autumn's Grey Solace|Авторы и продюсеры — Autumn's Grey Solace
+Developer|Разработка
+Disable Tutorials|Отключить обучение
+Debug options for developers|Отладка для разработчиков
+<size=75%>thanks for playing our game <3|<size=75%>Спасибо за игру <3
+Dedicated to|Посвящается
+Disable Autosave|Без автосохранений
+Overwrite Data?|Заменить данные?
+Additional Music|Дополнительная музыка
+Autosaves|Автосохранения
+Always Show Skip Button|Всегда показывать пропуск
+Click to Start|Нажми, чтобы начать
+Delete Player Pref|Сброс настроек
+<size=66%>Settings|<size=66%>Настройки
+Creative Director / Art Director|Творческий и арт-директор
+Lead Programmer|Ведущий программист
+3D Artist|3D-художник
+Lead Writer|Ведущий сценарист
+Assistant Art Director|Помощник арт-директора
+Lead Animator|Ведущий аниматор
+Programmer|Программист
+Audio Designer|Звукорежиссёр
+Music Composer|Композитор
+Founders|Основатели
+Gameplay Design|Игровая механика
+Concept Art|Концепт-арт
+Character Design|Дизайн персонажей
+Narrative Design|Нарративный дизайн
+Writing|Сценарий
+Word Combinations|Сочетания слов
+2D Illustration|2D-иллюстрации
+2D Animation|2D-анимация
+3D Modelling|3D-моделирование
+3D Animation|3D-анимация
+UI Design|Дизайн интерфейса
+Programming|Программирование
+Copy Editing|Редактура
+Voice of Nima Lee|Голос Нимы Ли
+Voice of Annabelle Lee|Голос Аннабель Ли
+Sound Design|Звуковое оформление
+Game Audio Mix and Mastering|Сведение и мастеринг
+Sound Implementation|Интеграция звука
+Trailer Music|Музыка трейлера
+Trailer Production|Создание трейлера
+Trailer Audio Mix and Master|Звук трейлера
+Additional Animation|Дополнительная анимация
+Animated Trailer|Анимационный трейлер
+Animated Trailer Art Direction|Арт-дирекция трейлера
+Additional Writing|Дополнительный сценарий
+Additional Art|Дополнительная графика
+Additional Programming|Помощь в программировании
+QA Tester|Тестирование
+Business Development|Развитие бизнеса
+Logo Design|Логотип
+Title Screen Illustration|Иллюстрация на заставке
+Achievement Art|Иконки достижений
+PR|Связи с общественностью
+Localization|Локализация
+Social Media|Социальные сети
+Playtest Coordinator|Координатор тестирования
+Advisor|Консультант
+Mute Copyrighted Music|Без лицензионной музыки
+Debug Mode: Press [-] key in game to open debug menu. Used to obtain words/jump to chapters.|В игре нажми [-], чтобы открыть меню отладки. Там можно добавить слова или перейти к другой главе.
+Unlimited|Без лимита
+Back|Назад
+Baseline|Исходное состояние
+Enable Debug Mode|Режим отладки
+Ambience Volume|Громкость окружения
+Special Thanks|Особая благодарность
+DELETED|УДАЛЕНО
+Carnage|Резня
+Display|Экран
+Quick Load|Быстрая загрузка
+Manual Saves|Свои сохранения
+Manual saves|Свои сохранения
+Menus|Меню
+"Nima Lee Poem" based on|«Поэма о Ниме Ли» по мотивам стихотворения
+OPENED|ОТКРЫТО
+Endings All|Все концовки
+Anti Aliasing|Сглаживание
+Funded by Outersloth|При поддержке Outersloth
+Fissure|Разлом
+Sound Effects Volume|Громкость эффектов
+Thank you for playing|Спасибо за игру
+Skip continues after choice|Пропуск после выбора
+Skip unseen text|Пропускать новый текст
+YOU hurt me|ТЫ сделала мне больно
+S L A P|П О Щ Ё Ч И Н А
+Pride     Guilt|Гордость     Вина
+Escape     Martyr|Побег     Мученик
+Home    Judgement|Дом    Суд
+Life     Fossil|Жизнь     Окаменелость
+Ruin     Punishment|Крах     Наказание
+Dreams ?|Сны?
+Karst|Карст
+Would you like to begin the next loop?|Начать следующий цикл?
+Mountains|Горы
+Hoodoos|Каменные столбы
+Oxbow Lake|Старица
+Search...|Поиск…
+Canyons|Каньоны
+Responses that are white do not advance the story.|Белые ответы не продвигают сюжет.
+Tutorials|Обучение
+Unsaved progress will be lost.|Прогресс не сохранится.
+<size=16>Bu-by<size=14>e<size=13>e<size=12>e<size=10>ee<size=8>eee<size=6>eeee<size=4>eeeee<size=3>eeeee<size=2>eeeeeee.|<size=16>Пока<size=14>а<size=13>а<size=12>а<size=10>аа<size=8>ааа<size=6>аааа<size=4>ааааа<size=3>ааааа<size=2>ааааааа.
+Advance story|Дальше по сюжету
+SKIP|<size=75%>ПРОПУСК</size>
+Filter words|Фильтр слов
+last autosave:|Автосохранение:
+At certain points in the story, you will need to respond to questions to continue. Drag and drop words into your head to choose how to respond.|Иногда, чтобы продолжить, нужно ответить на вопрос. Перетащи нужные слова в голову.
+Exploration|Исследование
+<color=#61D997><b>Click here</b></color> to pause. The save, tutorial, and settings menus can also be found here.|<color=#61D997><b>Нажми сюда</b></color>, чтобы сделать паузу. Здесь же находятся сохранения, обучение и настройки.
+At certain points in the story, you will have a chance to explore areas to find clues to prepare for future tests.|Когда будет возможность, осмотрись. Ты можешь найти подсказки для следующих испытаний.
+New thoughts can be formed by dragging and dropping words inside the brain on the right.|Перетащи одно слово на другое в мозгу справа. Так появится новая мысль.
+<color=#61D997><b>Drag words to your head</b></color> to unlock dialogue options|<color=#61D997><b>Перетащи слова в голову</b></color>, чтобы открыть варианты ответа
+<color=#61D997><b>Double click a word</b></color> to duplicate it|<color=#61D997><b>Дважды нажми на слово</b></color>, чтобы создать его копию
+Go Back|Назад
+- Response that is green advances the story.|- Зелёный ответ продвигает сюжет.
+- Response that is white starts a short conversation, and loops back to the same questions.|- Белый ответ начинает короткий разговор, после которого ты вернёшься к тем же вопросам.
+Next|Далее
+Dialogue History|История диалогов
+<color=#61D997><b>Click here</b></color> to check dialogue history and word combination history.|<color=#61D997><b>Нажми сюда</b></color>, чтобы открыть историю диалогов и сочетаний слов.
+Favourite|В избранное
+<color=#61D997><b>Click any words</b></color> in the library to add to your brain|<color=#61D997><b>Выбери слова</b></color> в библиотеке, чтобы добавить их в мозг
+Combine words|Сочетание слов
+Word History|История слов
+BACK|<size=75%>НАЗАД</size>
+<color=#61D997><b>Drag and combine</b></color> words in your brain to unlock new words|<color=#61D997><b>Перетаскивай и соединяй</b></color> слова в мозгу, чтобы открывать новые
+Move / Inspect|Движение и осмотр
+How To Play|Как играть
+<color=#61D997><b>Click the clear button</b></color> to remove all words in the brain|<color=#61D997><b>Нажми кнопку очистки</b></color>, чтобы убрать все слова из мозга
+Go back to main menu?|Вернуться в меню?
+Use the filtering options to find words you need|Фильтры помогут найти нужные слова
+The usable words are highlighted in the word list. You can filter by usable words only by checking the box.|Подходящие слова подсвечены. Поставь галочку, чтобы видеть только их.
+LOADING|ЗАГРУЗКА
+Words highlighted in green can be used in conversation. <color=#61D997><b>Click here</b></color> to filter by "Available Choices."|Зелёные слова пригодятся в разговоре. <color=#61D997><b>Нажми сюда</b></color>, чтобы включить фильтр «Доступные ответы».
+You can now skip seen dialogue with the skip button.|Теперь кнопка пропуска позволяет пропускать прочитанные диалоги.
+Clear Brain|Очистить мозг
+You remember words from the previous loop at the start of every day.|В начале каждого дня ты вспоминаешь слова из прошлого цикла.
+Debug Save|Отладочное сохранение
+- End of History -|– Конец истории –
+Change the skip options in settings.|Параметры пропуска можно изменить в настройках.
+Quit Game|Выйти из игры
+Left click on object to move closer, or inspect it.|Левая кнопка мыши — подойти ближе или осмотреть предмет.
+Right click to move back.|Правая кнопка — вернуться.
+The story will advance with certain interactions such as knocking the door for mom.|Некоторые действия продвигают сюжет. Например, можно постучать в дверь и позвать маму.
+<color=#61D997><b>Right click a word</b></color> to delete it|<color=#61D997><b>Нажми на слово правой кнопкой</b></color>, чтобы удалить его
+Begin Next Loop|Начать новый цикл
+Back To Main Menu|В главное меню
+Load Last Autosave|Загрузить автосохранение
+Word\nHistory|<size=97><line-height=172>История\nслов</line-height></size>
+Pause|Пауза
+To add new word to the brain, click on the word you want to add from the word list on the left.|Чтобы добавить слово в мозг, нажми на него в списке слева.
+- Double left click on a word to duplicate.|- Двойной щелчок левой кнопкой — скопировать слово.
+- Right click on a word to delete.|- Щелчок правой кнопкой — удалить слово.
+- Click the Clear icon to remove all words from brain.|- Кнопка очистки убирает из мозга все слова.
+In the library, you can use various filter option to help you find the concept you are looking for.|Фильтры в библиотеке помогут найти нужное слово.
+Dialogue\nHistory|<size=97><line-height=172>История\nдиалогов</line-height></size>
+Quit without saving?|Выйти из игры?
+New|Пусто
+No save file found.|Нет сохранений.
+S U R P R I S E ??|С Ю Р П Р И З ??
+Balanced|Баланс
+Was this bed always so lumpy?|Кровать всегда была такой бугристой?
+What? Why are you asking?|Что? Почему ты спрашиваешь?
+"My gosh, you really WERE hungry."|«Ого, ты и ПРАВДА проголодалась».
+UI Background Bedroom|Фон спальни
+UI Background Bedroom Night|Фон спальни ночью
+UI Background Boiler|Фон котельной
+UI Background Main Interview|Фон испытания
+UI Background Bunker|Фон бункера
+UI Background Test Room|Фон комнаты испытаний
+UI A Background Only|Только фон
+UI A No Background|Без фона
+MainScene|Основная сцена
