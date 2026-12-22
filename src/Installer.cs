@@ -10,7 +10,7 @@ using System.Collections.Generic;
 using System.Threading;
 
 [assembly: AssemblyTitle("Am I Nima RU")]
-[assembly: AssemblyVersion("1.0.2.0")]
+[assembly: AssemblyVersion("1.0.3.0")]
 
 static partial class Installer {
   const string Title="Am I Nima";

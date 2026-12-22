@@ -2,11 +2,11 @@ using System;
 using System.IO;
 using System.Linq;
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 using NimaRU;
 
-// Runs before the first scene in a disposable copy. Use the dimensions of
-// level2's pause buttons and the two 420-unit confirmation panels.
+// Runs before the first scene in a disposable copy, using level2's UI dimensions.
 public class LayoutQA {
   static TMP_FontAsset regular,bold;
   static string log;
@@ -76,6 +76,29 @@ public class LayoutQA {
       Require(info.lineCount==2 && step>=86 && step<=120 && title.textBounds.size.x<=631,"history heading layout");
     }
   }
+  static void TestDialogueSkip(RectTransform canvas) {
+    var group=Box(canvas,"Story Control Buttons",319.79f,20);
+    var layout=group.gameObject.AddComponent<VerticalLayoutGroup>();
+    layout.childControlWidth=false;
+    layout.childControlHeight=true;
+    layout.childForceExpandWidth=false;
+    var button=Box(group,"Button Skip",50.97f,20,25.48f);
+    var t=Label(button,0,0,20,false);
+    t.rectTransform.anchorMin=Vector2.zero;
+    t.rectTransform.anchorMax=Vector2.one;
+    t.alignment=TextAlignmentOptions.Center;
+    t.text="SKIP";
+    LayoutRebuilder.ForceRebuildLayoutImmediate(group);
+    t.ForceMeshUpdate(true,true);
+    var info=t.textInfo;
+    var text=String.Concat(info.characterInfo.Take(info.characterCount).Select(c=>c.character).ToArray());
+    var b=t.textBounds;
+    var rect=t.rectTransform.rect;
+    Say("Dialogue "+text+" size "+b.size+" button "+rect.size+" lines "+info.lineCount);
+    Require(text=="ПРОПУСК" && info.lineCount==1,"dialogue skip wrap");
+    Require(b.min.x>=rect.xMin+2 && b.max.x<=rect.xMax-2 && b.min.y>=rect.yMin && b.max.y<=rect.yMax,"dialogue skip bounds");
+    Require(Math.Abs(b.center.x)<1 && Math.Abs(button.anchoredPosition.x-rect.width/2)<0.1f,"dialogue skip alignment");
+  }
   static void Test() {
     var fonts=Resources.LoadAll<TMP_FontAsset>("");
     Say(String.Join(";",fonts.Select(f=>f.name).ToArray()));
@@ -84,6 +107,7 @@ public class LayoutQA {
     var canvas=Box(null,"Anchor",800,450);
     canvas.gameObject.AddComponent<Canvas>().renderMode=RenderMode.ScreenSpaceOverlay;
     TestHistory(canvas);
+    TestDialogueSkip(canvas);
     var group=Box(canvas,"Options",640,360);
     var b=Box(group,"Resume",640,60);
     var l=Box(b,"Tail",45,45,-95);

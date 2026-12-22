@@ -20,6 +20,14 @@ namespace NimaRU {
       var button=label.transform.parent;
       if(!button || !button.parent)return null;
       var group=button.parent;
+      // The dialogue row keeps the button's left edge fixed and uses its own width.
+      // Widen the hit area along with the stretched text. Credits use a different button.
+      if(button.name=="Button Skip" && group.name=="Story Control Buttons") {
+        var rect=button as RectTransform;
+        if(Russian.Enabled && rect && rect.rect.width<92f)
+          rect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal,92f);
+        return null;
+      }
       bool pause=group.name=="Options" && group.parent && group.parent.name=="Anchor";
       bool credits=group.name=="Credit Canvas" && button.name=="Skip Button";
       if(!pause && !credits)return null;
